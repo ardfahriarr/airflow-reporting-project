@@ -1,0 +1,31 @@
+{
+    "table_name": "sto_online_shop",
+    "enabled": true,
+    "source": {
+        "connection_id": "titan_mysql",
+        "schema": "id_inventory_db",
+        "table": "sto_online_shop"
+    },
+    "destination": {
+        "connection_id": "titan_postgres",
+        "schema": "id_inventory_db",
+        "table": "sto_online_shop"
+    },
+    "extraction": {
+        "sql_file": "sql/master/id_inventory_db__sto_online_shop.sql",
+        "load_type": "FULL"
+    },
+    "loading": {
+        "write_mode": "REPLACE",
+        "primary_key": [],
+        "batch_size": 5000
+    },
+    "validation": {
+        "enabled": true,
+        "row_count_check": true
+    },
+    "retry": {
+        "retries": 2,
+        "retry_delay_seconds": 60
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "table_name": "t_order_masterdata_district",
+    "enabled": true,
+    "source": {
+        "connection_id": "titan_mysql",
+        "schema": "id_order_db",
+        "table": "t_order_masterdata_district"
+    },
+    "destination": {
+        "connection_id": "titan_postgres",
+        "schema": "id_order_db",
+        "table": "t_order_masterdata_district"
+    },
+    "extraction": {
+        "sql_file": "sql/master/id_order_db__t_order_masterdata_district.sql",
+        "load_type": "FULL"
+    },
+    "loading": {
+        "write_mode": "REPLACE",
+        "primary_key": [],
+        "batch_size": 5000
+    },
+    "validation": {
+        "enabled": true,
+        "row_count_check": true
+    },
+    "retry": {
+        "retries": 2,
+        "retry_delay_seconds": 60
+    }
+}

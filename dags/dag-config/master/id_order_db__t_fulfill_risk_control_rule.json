@@ -1,0 +1,31 @@
+{
+    "table_name": "t_fulfill_risk_control_rule",
+    "enabled": true,
+    "source": {
+        "connection_id": "titan_mysql",
+        "schema": "id_order_db",
+        "table": "t_fulfill_risk_control_rule"
+    },
+    "destination": {
+        "connection_id": "titan_postgres",
+        "schema": "id_order_db",
+        "table": "t_fulfill_risk_control_rule"
+    },
+    "extraction": {
+        "sql_file": "sql/master/id_order_db__t_fulfill_risk_control_rule.sql",
+        "load_type": "FULL"
+    },
+    "loading": {
+        "write_mode": "REPLACE",
+        "primary_key": [],
+        "batch_size": 5000
+    },
+    "validation": {
+        "enabled": true,
+        "row_count_check": true
+    },
+    "retry": {
+        "retries": 2,
+        "retry_delay_seconds": 60
+    }
+}

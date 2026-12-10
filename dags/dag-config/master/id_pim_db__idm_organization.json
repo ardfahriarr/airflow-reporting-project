@@ -1,0 +1,31 @@
+{
+    "table_name": "idm_organization",
+    "enabled": true,
+    "source": {
+        "connection_id": "titan_mysql",
+        "schema": "id_pim_db",
+        "table": "idm_organization"
+    },
+    "destination": {
+        "connection_id": "titan_postgres",
+        "schema": "id_pim_db",
+        "table": "idm_organization"
+    },
+    "extraction": {
+        "sql_file": "sql/master/id_pim_db__idm_organization.sql",
+        "load_type": "FULL"
+    },
+    "loading": {
+        "write_mode": "REPLACE",
+        "primary_key": [],
+        "batch_size": 5000
+    },
+    "validation": {
+        "enabled": true,
+        "row_count_check": true
+    },
+    "retry": {
+        "retries": 2,
+        "retry_delay_seconds": 60
+    }
+}

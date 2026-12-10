@@ -1,0 +1,31 @@
+{
+    "table_name": "t_payment_channel_error",
+    "enabled": true,
+    "source": {
+        "connection_id": "titan_mysql",
+        "schema": "id_payment_db",
+        "table": "t_payment_channel_error"
+    },
+    "destination": {
+        "connection_id": "titan_postgres",
+        "schema": "id_payment_db",
+        "table": "t_payment_channel_error"
+    },
+    "extraction": {
+        "sql_file": "sql/master/id_payment_db__t_payment_channel_error.sql",
+        "load_type": "FULL"
+    },
+    "loading": {
+        "write_mode": "REPLACE",
+        "primary_key": [],
+        "batch_size": 5000
+    },
+    "validation": {
+        "enabled": true,
+        "row_count_check": true
+    },
+    "retry": {
+        "retries": 2,
+        "retry_delay_seconds": 60
+    }
+}

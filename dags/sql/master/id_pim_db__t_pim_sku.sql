@@ -1,0 +1,35 @@
+-- Source: id_pim_db.t_pim_sku
+-- Load type: FULL
+
+SELECT
+    `ID`,
+    `PRODUCT_CODE`,
+    `SKU_CODE`,
+    `SKU_NO`,
+    `sku_NAME`,
+    `EXT_CODE`,
+    `MEDIA_LINK`,
+    `MOBILE_MEDIA_LINK`,
+    `BARCODE`,
+    `PRODUCT_PRICE`,
+    `SALE_PRICE`,
+    `STATUS`,
+    `SORT`,
+    `SKU_ATTRIBUTES`,
+    `UPDATE_USER`,
+    `UPDATE_TIME`,
+    `CREATE_USER`,
+    `CREATE_TIME`,
+    `LOGIC_DELETE`,
+    `TENANT_CODE`,
+    `EXTEND_PARAMS`,
+    `LOGIC_DELETE_FLAG`,
+    `DOMAIN_CODE`,
+    `ORG_CODE`,
+    `ONBOARD_TIME`,
+    `OFFBOARD_TIME`,
+    `QTY`,
+    `SOLD_QTY`,
+    `FIRST_ONBOARD_TIME`,
+    `STYLE_COLOR`
+FROM `id_pim_db`.`t_pim_sku`;

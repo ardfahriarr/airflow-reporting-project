@@ -1,0 +1,37 @@
+-- Source: id_member_db.mem_member_address
+-- Load type: FULL
+
+SELECT
+    `id`,
+    `domain_code`,
+    `tenant_code`,
+    `member_code`,
+    `address_type`,
+    `address_code`,
+    `default_address`,
+    `country_code`,
+    `country_name`,
+    `state_code`,
+    `state_name`,
+    `city_code`,
+    `city_name`,
+    `district_code`,
+    `district_name`,
+    `street_code`,
+    `street_name`,
+    `address1`,
+    `address2`,
+    `zip_code`,
+    `recipient_first_name`,
+    `recipient_last_name`,
+    `recipient_mobile`,
+    `recipient_email`,
+    `company_name`,
+    `ext_params`,
+    `create_user`,
+    `create_time`,
+    `update_user`,
+    `update_time`,
+    `type`,
+    `tax_id`
+FROM `id_member_db`.`mem_member_address`;

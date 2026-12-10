@@ -1,0 +1,36 @@
+-- Source: id_pim_db.t_pim_product
+-- Load type: FULL
+
+SELECT
+    `ID`,
+    `PRODUCT_CODE`,
+    `PRODUCT_NO`,
+    `EXT_CODE`,
+    `BARCODE`,
+    `PRODUCT_NAME`,
+    `MEDIA_LINK`,
+    `MOBILE_MEDIA_LINK`,
+    `PRODUCT_TYPE`,
+    `PRODUCT_PRICE`,
+    `SALE_PRICE`,
+    `BRAND_CODE`,
+    `PRODUCT_DESCRIPTION`,
+    `SORT`,
+    `EXTEND_PARAMS`,
+    `STATUS`,
+    `UPDATE_USER`,
+    `UPDATE_TIME`,
+    `CREATE_USER`,
+    `CREATE_TIME`,
+    `LOGIC_DELETE`,
+    `LOGIC_DELETE_FLAG`,
+    `TENANT_CODE`,
+    `DOMAIN_CODE`,
+    `ORG_CODE`,
+    `ONBOARD_TIME`,
+    `OFFBOARD_TIME`,
+    `MAIN_PRODUCT_NO`,
+    `FIRST_ONBOARD_TIME`,
+    `BLACKLIST_EXPIRATION_TIME`,
+    `brand_name`
+FROM `id_pim_db`.`t_pim_product`;

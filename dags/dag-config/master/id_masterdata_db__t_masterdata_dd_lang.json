@@ -12,7 +12,7 @@
         "table": "t_masterdata_dd_lang"
     },
     "extraction": {
-        "sql_file": "sql/master/id_masterdata_db__t_masterdata_dd_lang.sql",
+        "sql_file": "dags/sql/master/id_masterdata_db__t_masterdata_dd_lang.sql",
         "load_type": "FULL"
     },
     "loading": {

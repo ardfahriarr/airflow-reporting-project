@@ -12,7 +12,7 @@
         "table": "t_fulfill_risk_control_rule"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_fulfill_risk_control_rule.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_fulfill_risk_control_rule.sql",
         "load_type": "FULL"
     },
     "loading": {

@@ -12,7 +12,7 @@
         "table": "t_promo_activity_product"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_promo_activity_product.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_promo_activity_product.sql",
         "load_type": "FULL"
     },
     "loading": {

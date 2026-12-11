@@ -12,7 +12,7 @@
         "table": "t_promo_incentive_limited"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_promo_incentive_limited.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_promo_incentive_limited.sql",
         "load_type": "FULL"
     },
     "loading": {

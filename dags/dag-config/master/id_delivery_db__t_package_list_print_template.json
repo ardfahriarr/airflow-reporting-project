@@ -12,7 +12,7 @@
         "table": "t_package_list_print_template"
     },
     "extraction": {
-        "sql_file": "sql/master/id_delivery_db__t_package_list_print_template.sql",
+        "sql_file": "dags/sql/master/id_delivery_db__t_package_list_print_template.sql",
         "load_type": "FULL"
     },
     "loading": {

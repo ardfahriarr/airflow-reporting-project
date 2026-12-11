@@ -12,7 +12,7 @@
         "table": "t_fulfill_accounting_subject"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_fulfill_accounting_subject.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_fulfill_accounting_subject.sql",
         "load_type": "FULL"
     },
     "loading": {

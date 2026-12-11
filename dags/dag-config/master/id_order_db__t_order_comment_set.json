@@ -12,7 +12,7 @@
         "table": "t_order_comment_set"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_order_comment_set.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_order_comment_set.sql",
         "load_type": "FULL"
     },
     "loading": {

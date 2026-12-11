@@ -12,7 +12,7 @@
         "table": "mem_member"
     },
     "extraction": {
-        "sql_file": "sql/master/id_member_db__mem_member.sql",
+        "sql_file": "dags/sql/master/id_member_db__mem_member.sql",
         "load_type": "FULL"
     },
     "loading": {

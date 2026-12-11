@@ -12,7 +12,7 @@
         "table": "datav_gmv_by_channel"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__datav_gmv_by_channel.sql",
+        "sql_file": "dags/sql/master/id_order_db__datav_gmv_by_channel.sql",
         "load_type": "FULL"
     },
     "loading": {

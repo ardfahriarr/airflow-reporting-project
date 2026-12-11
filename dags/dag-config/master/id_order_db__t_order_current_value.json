@@ -12,7 +12,7 @@
         "table": "t_order_current_value"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_order_current_value.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_order_current_value.sql",
         "load_type": "FULL"
     },
     "loading": {

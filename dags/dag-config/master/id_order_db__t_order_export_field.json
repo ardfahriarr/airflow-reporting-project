@@ -12,7 +12,7 @@
         "table": "t_order_export_field"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_order_export_field.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_order_export_field.sql",
         "load_type": "FULL"
     },
     "loading": {

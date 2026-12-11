@@ -12,7 +12,7 @@
         "table": "datav_shop"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__datav_shop.sql",
+        "sql_file": "dags/sql/master/id_order_db__datav_shop.sql",
         "load_type": "FULL"
     },
     "loading": {

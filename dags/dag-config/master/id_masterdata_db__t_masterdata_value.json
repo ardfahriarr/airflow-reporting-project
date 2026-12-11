@@ -12,7 +12,7 @@
         "table": "t_masterdata_value"
     },
     "extraction": {
-        "sql_file": "sql/master/id_masterdata_db__t_masterdata_value.sql",
+        "sql_file": "dags/sql/master/id_masterdata_db__t_masterdata_value.sql",
         "load_type": "FULL"
     },
     "loading": {

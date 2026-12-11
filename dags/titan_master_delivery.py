@@ -11,8 +11,7 @@ from airflow.providers.mysql.hooks.mysql import MySqlHook
 from airflow.providers.postgres.hooks.postgres import PostgresHook
 
 from MySQLdb.cursors import SSCursor
-from psycopg2 import sql
-from psycopg2.extras import execute_values
+from psycopg import sql
 
 
 # =====================================================
@@ -22,11 +21,11 @@ from psycopg2.extras import execute_values
 DAG_DIR = Path(__file__).resolve().parent
 
 CONFIG_DIR = (
-    DAG_DIR.parent / "config" / "tables"
+    DAG_DIR.parent / "dags" / "dag-config" / "master"
 )
 
 SQL_DIR = (
-    DAG_DIR.parent / "sql" / "master"
+    DAG_DIR.parent / "dags" / "sql" / "master"
 )
 
 SCHEMA_NAME = "id_delivery_db"
@@ -38,6 +37,9 @@ BATCH_SIZE = 5000
 # =====================================================
 
 def ingest_table(config):
+
+    target_schema = config["destination"]["schema"]
+    target_table = config["destination"]["table"]
 
     source = config["source"]
     destination = config["destination"]
@@ -111,43 +113,43 @@ def ingest_table(config):
         )
 
         insert_sql = sql.SQL("""
-            INSERT INTO {} ({})
-            VALUES %s
+            INSERT INTO {}.{} ({})
+            VALUES ({})
         """).format(
-            sql.Identifier(staging_table),
+            sql.Identifier(target_schema),
+            sql.Identifier(target_table),
+            sql.SQL(", ").join(map(sql.Identifier, columns)),
             sql.SQL(", ").join(
-                sql.Identifier(col)
-                for col in columns
+                sql.Placeholder() for _ in columns
             )
+        )
+
+        target_cursor.executemany(
+            insert_sql,
+            rows
         )
 
         # ---------------------------------------------
         # BATCH INSERT
         # ---------------------------------------------
 
-        while True:
+        total_rows = 0
+        batch_size = config["loading"]["batch_size"]
 
-            rows = source_cursor.fetchmany(
-                loading.get("batch_size", BATCH_SIZE)
-            )
+        while True:
+            rows = source_cursor.fetchmany(batch_size)
 
             if not rows:
                 break
 
-            execute_values(
-                target_cursor,
-                insert_sql.as_string(target_conn),
-                rows,
-                page_size=BATCH_SIZE
+            target_cursor.executemany(
+                insert_sql,
+                rows 
             )
 
             total_rows += len(rows)
 
-            logging.info(
-                "%s: loaded %s rows",
-                source_table,
-                total_rows
-            )
+        print(f"Total rows extracted: {total_rows}")
 
         # ---------------------------------------------
         # VALIDATE STAGING
@@ -262,7 +264,7 @@ TABLES = [
     "t_delivery_area",
     "t_logistic_channel_config",
     "t_logistic_channel_config_template",
-    # Add the fourth master table from the Excel mapping
+    "t_package_list_print_template",
 ]
 
 TABLE_CONFIGS = {}

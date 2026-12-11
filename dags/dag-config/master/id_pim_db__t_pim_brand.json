@@ -12,7 +12,7 @@
         "table": "t_pim_brand"
     },
     "extraction": {
-        "sql_file": "sql/master/id_pim_db__t_pim_brand.sql",
+        "sql_file": "dags/sql/master/id_pim_db__t_pim_brand.sql",
         "load_type": "FULL"
     },
     "loading": {

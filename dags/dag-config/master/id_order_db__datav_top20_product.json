@@ -12,7 +12,7 @@
         "table": "datav_top20_product"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__datav_top20_product.sql",
+        "sql_file": "dags/sql/master/id_order_db__datav_top20_product.sql",
         "load_type": "FULL"
     },
     "loading": {

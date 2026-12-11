@@ -12,7 +12,7 @@
         "table": "t_payment_tenant_channel_config"
     },
     "extraction": {
-        "sql_file": "sql/master/id_payment_db__t_payment_tenant_channel_config.sql",
+        "sql_file": "dags/sql/master/id_payment_db__t_payment_tenant_channel_config.sql",
         "load_type": "FULL"
     },
     "loading": {

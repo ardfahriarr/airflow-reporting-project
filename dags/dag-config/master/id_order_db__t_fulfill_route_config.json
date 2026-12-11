@@ -12,7 +12,7 @@
         "table": "t_fulfill_route_config"
     },
     "extraction": {
-        "sql_file": "sql/master/id_order_db__t_fulfill_route_config.sql",
+        "sql_file": "dags/sql/master/id_order_db__t_fulfill_route_config.sql",
         "load_type": "FULL"
     },
     "loading": {

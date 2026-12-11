@@ -12,7 +12,7 @@
         "table": "t_payment_app"
     },
     "extraction": {
-        "sql_file": "sql/master/id_payment_db__t_payment_app.sql",
+        "sql_file": "dags/sql/master/id_payment_db__t_payment_app.sql",
         "load_type": "FULL"
     },
     "loading": {

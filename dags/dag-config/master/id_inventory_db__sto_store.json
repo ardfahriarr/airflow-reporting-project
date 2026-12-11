@@ -12,7 +12,7 @@
         "table": "sto_store"
     },
     "extraction": {
-        "sql_file": "sql/master/id_inventory_db__sto_store.sql",
+        "sql_file": "dags/sql/master/id_inventory_db__sto_store.sql",
         "load_type": "FULL"
     },
     "loading": {

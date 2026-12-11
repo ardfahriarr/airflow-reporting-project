@@ -12,7 +12,7 @@
         "table": "t_logistic_channel_config_template"
     },
     "extraction": {
-        "sql_file": "sql/master/id_delivery_db__t_logistic_channel_config_template.sql",
+        "sql_file": "dags/sql/master/id_delivery_db__t_logistic_channel_config_template.sql",
         "load_type": "FULL"
     },
     "loading": {
